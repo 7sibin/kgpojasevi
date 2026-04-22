@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KG Pojasevi — Sigurnost koja drži od 1995.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" type="image/png" href="logo.png">
+</head>
+<body>
+
+<!-- Cursor -->
+<div id="cd"></div>
+<div id="cr"></div>
+<!-- Progress -->
+<div id="prog"></div>
+
+<!-- LOADER -->
+<div id="ldr">
+  <div id="ldr-n">0</div>
+  <div id="ldr-b"><div id="ldr-f"></div></div>
+  <div id="ldr-l">UČITAVANJE — KG POJASEVI 1995</div>
+</div>
+
+<!-- Floating product image -->
+<div id="phi"><div class="phi-bg"></div><span class="phi-lbl" id="phi-lbl">—</span><span class="phi-cat" id="phi-cat">—</span></div>
+
+<!-- NAV -->
+<nav id="nav">
+  <a href="#" class="n-logo" id="to-top">
+    <div class="n-mark">KG</div>
+    <div class="n-txt"><strong>KG Pojasevi</strong><small>EST. 1995 · KRAGUJEVAC</small></div>
+  </a>
+  <div class="n-links" id="n-links">
+    <a href="#" data-to="products">Proizvodi</a>
+    <a href="#" data-to="services">Usluge</a>
+    <a href="#" data-to="timeline">Nasleđe</a>
+    <a href="#" data-to="contact">Kontakt</a>
+    <button class="n-cta" data-to="contact">Zatraži ponudu →</button>
+  </div>
+  <button class="n-burger" id="n-burger" aria-label="Meni">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="n-backdrop" id="n-backdrop"></div>
+
+<!-- WHATSAPP FLOATING BUTTON -->
+<a href="https://wa.me/38166058855" target="_blank" rel="noopener" id="wa-btn" aria-label="WhatsApp kontakt">
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+  </svg>
+  <span class="wa-pulse"></span>
+</a>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="h-grid"></div>
+  <div class="h-blob"></div>
+  <div class="h-blob2"></div>
+  <div class="h-belt"><div class="belt-stripe-v"></div><div class="belt-glow"></div></div>
+  <div class="h-tag"><div class="h-dot"></div>SRPSKA PROIZVODNJA · ECE R16 · OD 1995.</div>
+  <h1 class="h-h1">
+    <span class="hl"><span>Pojasevi</span></span>
+    <span class="hl"><span style="color:var(--acc)">koji drže</span></span>
+    <span class="hl"><span>kad je bitno.</span></span>
+  </h1>
+  <div class="h-bot">
+    <div>
+      <p class="h-desc">Proizvodimo i ugrađujemo sigurnosne pojaseve u Kragujevcu — za automobile, moto, dečija sedišta i sve što se kreće.</p>
+      <div class="h-acts">
+        <button class="btn-p" data-to="products">Pogledaj katalog →</button>
+        <button class="btn-s" data-to="contact">Kontakt ↗</button>
+      </div>
+    </div>
+    <div class="h-stats">
+      <div><div class="hs-n"><span class="cu" data-t="31">0</span><span class="a">+</span></div><div class="hs-l">GOD. ISKUSTVA</div></div>
+      <div><div class="hs-n"><span class="cu" data-t="15">0</span><span class="a">k+</span></div><div class="hs-l">UGRADNJI</div></div>
+      <div><div class="hs-n">ECE</div><div class="hs-l">HOMOLOGACIJA</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="mq-sec" id="marquee-sec">
+  <div class="mq-row"><div class="mq-track" id="mq1"></div></div>
+  <div class="mq-row"><div class="mq-track rv2" id="mq2"></div></div>
+</div>
+
+<!-- STATS -->
+<div class="stats-wrap">
+  <div class="stats-grid">
+    <div class="st-cell rv" data-d="1">
+      <div class="st-n"><span class="cu" data-t="31">0</span><span class="st-suf">+</span></div>
+      <div class="st-l">GODINA ISKUSTVA</div>
+      <div class="st-idx">01</div>
+    </div>
+    <div class="st-cell rv" data-d="2">
+      <div class="st-n"><span class="cu" data-t="15">0</span><span class="st-suf">k+</span></div>
+      <div class="st-l">UGRADNJI</div>
+      <div class="st-idx">02</div>
+    </div>
+    <div class="st-cell rv" data-d="3">
+      <div class="st-n"><span class="cu" data-t="540">0</span><span class="st-suf">+</span></div>
+      <div class="st-l">MODELA U PONUDI</div>
+      <div class="st-idx">03</div>
+    </div>
+    <div class="st-cell rv" data-d="4">
+      <div class="st-n">ECE<span class="st-suf"> R16</span></div>
+      <div class="st-l">HOMOLOGACIJA</div>
+      <div class="st-idx">04</div>
+    </div>
+  </div>
+</div>
+
+<!-- PRODUCTS -->
+<section id="products" class="sec-b">
+  <div class="sec" style="padding-bottom:0;padding-top:0;padding-left:clamp(20px,4vw,52px);padding-right:clamp(20px,4vw,52px)">
+    <div class="sec-head rv">
+      <div><div class="sec-tag">(II) KATALOG</div><div class="sec-idx">03 / 06</div></div>
+      <h2 class="sec-h2">Četiri familije.<br><em>Bezbroj</em> kombinacija.</h2>
+    </div>
+    <div class="prod-list" id="prod-list">
+      <div class="pi rv" data-d="1" data-label="Automobilski Standard — trotačkasti pojas" data-cat="AUTOMOBILI">
+        <span class="pi-num">01</span>
+        <div><div class="pi-name">Automobilski Standard</div><div class="pi-cat">Osobna i komercijalna vozila · ECE R16</div></div>
+        <div style="display:flex;align-items:center;gap:24px"><span class="pi-cnt">200+ modela</span><span class="pi-arrow">→</span></div>
+      </div>
+      <div class="pi rv" data-d="2" data-label="Moto i Trkaći pojasevi — specijalizovano" data-cat="MOTORSPORT">
+        <span class="pi-num">02</span>
+        <div><div class="pi-name">Moto i Trkaći</div><div class="pi-cat">Motorsport · ATV · Rally · Circuit</div></div>
+        <div style="display:flex;align-items:center;gap:24px"><span class="pi-cnt">80+ modela</span><span class="pi-arrow">→</span></div>
+      </div>
+      <div class="pi rv" data-d="3" data-label="Dečija sedišta i pojasevi — i-Size" data-cat="DECA">
+        <span class="pi-num">03</span>
+        <div><div class="pi-name">Dečija Sedišta</div><div class="pi-cat">0–12 god. · i-Size / R129 · Sertifikovano</div></div>
+        <div style="display:flex;align-items:center;gap:24px"><span class="pi-cnt">60+ modela</span><span class="pi-arrow">→</span></div>
+      </div>
+      <div class="pi rv" data-d="4" data-label="Pribor i delovi — sponke, retraktori" data-cat="DELOVI">
+        <span class="pi-num">04</span>
+        <div><div class="pi-name">Pribor i Delovi</div><div class="pi-cat">Sponke · Retraktori · Uporišta · Adapteri</div></div>
+        <div style="display:flex;align-items:center;gap:24px"><span class="pi-cnt">300+ artikala</span><span class="pi-arrow">→</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="sec-b" style="border-top:1px solid var(--line)">
+  <div class="sec" style="padding-top:0;padding-bottom:0;padding-left:clamp(20px,4vw,52px);padding-right:clamp(20px,4vw,52px)">
+    <div class="sec-head rv" style="padding-top:clamp(80px,12vw,160px)">
+      <div><div class="sec-tag">(III) USLUGE</div><div class="sec-idx">04 / 06</div></div>
+      <h2 class="sec-h2">Od konzultacije<br>do <em>ključa u ruci</em>.</h2>
+    </div>
+  </div>
+  <div class="svc-grid">
+    <div class="sc-card rv" data-d="1">
+      <div>
+        <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:28px">
+          <div class="sc-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+          <span class="sc-num">S·01</span>
+        </div>
+        <div class="sc-name">Profesionalna Ugradnja</div>
+        <p class="sc-desc" style="margin-top:14px">Certifikovani tehničari ugrađuju pojaseve po specifikacijama proizvođača. Svaka ugradnja praćena sertifikatom i garancijom.</p>
+      </div>
+      <div style="display:flex;justify-content:space-between;align-items:center">
+        <span class="sc-time">1–2h</span>
+        <span style="font-size:20px;font-weight:300">→</span>
+      </div>
+    </div>
+    <div class="sc-card rv" data-d="2">
+      <div>
+        <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:28px">
+          <div class="sc-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/></svg></div>
+          <span class="sc-num">S·02</span>
+        </div>
+        <div class="sc-name">Popravak i Obnova</div>
+        <p class="sc-desc" style="margin-top:14px">Servis starih ili oštećenih pojaseva — zamena sponki, retraktora i mehaničkih komponenti bez potrebe za kompletnom zamenom.</p>
+      </div>
+      <div style="display:flex;justify-content:space-between;align-items:center">
+        <span class="sc-time">24–48h</span>
+        <span style="font-size:20px;font-weight:300">→</span>
+      </div>
+    </div>
+    <div class="sc-card rv" data-d="3">
+      <div>
+        <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:28px">
+          <div class="sc-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 00.3 1.8l.1.1a2 2 0 01-2.8 2.8l-.1-.1a1.7 1.7 0 00-1.8-.3 1.7 1.7 0 00-1 1.5V21a2 2 0 01-4 0v-.1a1.7 1.7 0 00-1.1-1.5 1.7 1.7 0 00-1.8.3l-.1.1a2 2 0 01-2.8-2.8l.1-.1a1.7 1.7 0 00.3-1.8 1.7 1.7 0 00-1.5-1H3a2 2 0 010-4h.1a1.7 1.7 0 001.5-1.1 1.7 1.7 0 00-.3-1.8l-.1-.1a2 2 0 012.8-2.8l.1.1a1.7 1.7 0 001.8.3h.1a1.7 1.7 0 001-1.5V3a2 2 0 014 0v.1a1.7 1.7 0 001 1.5 1.7 1.7 0 001.8-.3l.1-.1a2 2 0 012.8 2.8l-.1.1a1.7 1.7 0 00-.3 1.8v.1a1.7 1.7 0 001.5 1H21a2 2 0 010 4h-.1a1.7 1.7 0 00-1.5 1z"/></svg></div>
+          <span class="sc-num">S·03</span>
+        </div>
+        <div class="sc-name">Prilagođeni Dizajn</div>
+        <p class="sc-desc" style="margin-top:14px">Izrada pojaseva po meri — boja, dužina, materijal i tip kopče. Za motorsport, kolekcionare i specijalna vozila.</p>
+      </div>
+      <div style="display:flex;justify-content:space-between;align-items:center">
+        <span class="sc-time">7–14 dana</span>
+        <span style="font-size:20px;font-weight:300">→</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MANIFESTO -->
+<div class="manifesto rv-sc">
+  <div class="manifesto-q">Ne pravimo <em>najjeftinije</em> pojaseve.<br>Pravimo pojaseve <em>koji drže</em>.</div>
+  <div class="manifesto-author">— KG POJASEVI, KRAGUJEVAC, 1995.</div>
+</div>
+
+<!-- TIMELINE -->
+<section id="timeline" class="sec-b" style="border-top:1px solid var(--line)">
+  <div class="sec" style="padding-left:clamp(20px,4vw,52px);padding-right:clamp(20px,4vw,52px)">
+    <div class="sec-head rv">
+      <div><div class="sec-tag">(IV) NASLEĐE</div><div class="sec-idx">05 / 06</div></div>
+      <h2 class="sec-h2"><em>1995</em> — danas.</h2>
+    </div>
+    <div class="tl-wrap">
+      <div class="tl-spine"><div class="tl-spine-fill" id="tl-fill"></div></div>
+      <div class="tl-item rv" data-d="1">
+        <div class="tl-dot"></div>
+        <div class="tl-yr">1995</div>
+        <div><div class="tl-title">Osnivanje</div><p class="tl-desc">Prva radionica u Kragujevcu. Troje ljudi, jedna mašina za šivenje i ideja da se napravi nešto trajno.</p></div>
+      </div>
+      <div class="tl-item rv" data-d="2">
+        <div class="tl-dot"></div>
+        <div class="tl-yr">2003</div>
+        <div><div class="tl-title">Sertifikacija</div><p class="tl-desc">Dobijamo prvu ECE R16 homologaciju. Prelazimo na serijsku proizvodnju i ulazimo na regionalno tržište.</p></div>
+      </div>
+      <div class="tl-item rv" data-d="3">
+        <div class="tl-dot"></div>
+        <div class="tl-yr">2011</div>
+        <div><div class="tl-title">Motorsport</div><p class="tl-desc">Počinjemo da pravimo trkaće pojaseve za regionalna rally takmičenja. Partneri sa tri nacionalna prvaka.</p></div>
+      </div>
+      <div class="tl-item rv" data-d="4">
+        <div class="tl-dot"></div>
+        <div class="tl-yr">2018</div>
+        <div><div class="tl-title">Dečija zaštita</div><p class="tl-desc">Lansiramo liniju dečijih sedišta testiranih po i-Size standardu. Najstroža evropska norma bezbednosti.</p></div>
+      </div>
+      <div class="tl-item rv" data-d="5" style="border-bottom:none">
+        <div class="tl-dot"></div>
+        <div class="tl-yr">2024</div>
+        <div><div class="tl-title">Novi pogon</div><p class="tl-desc">Širimo se na 2500 m². Digitalizujemo celu proizvodnu liniju i uvodimo robotizovano testiranje.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="sec-b" style="border-top:1px solid var(--line)">
+  <div class="sec" style="padding-left:clamp(20px,4vw,52px);padding-right:clamp(20px,4vw,52px)">
+    <div class="ct-wrap">
+      <div class="rv-l">
+        <div class="ct-big">Javite se.<br><em>Odgovaramo</em><br>brzo.</div>
+        <div>
+          <div class="ct-info-row">
+            <div class="ct-info-ico"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+            <div><div class="ct-info-label">ADRESA</div><div class="ct-info-val">Industrijska ul. 42, 34000 Kragujevac</div></div>
+          </div>
+          <div class="ct-info-row">
+            <div class="ct-info-ico"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 11 19.79 19.79 0 01.11 2.38 2 2 0 012.11.2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg></div>
+            <div><div class="ct-info-label">TELEFON</div><div class="ct-info-val">+381 34 XXX XXX</div></div>
+          </div>
+          <div class="ct-info-row">
+            <div class="ct-info-ico"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+            <div><div class="ct-info-label">E-MAIL</div><div class="ct-info-val"><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="5a33343c351a313d772a35303b293f2c33742829">[email&#160;protected]</a></div></div>
+          </div>
+          <div class="ct-info-row" style="border-bottom:none">
+            <div class="ct-info-ico"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+            <div><div class="ct-info-label">RADNO VREME</div><div class="ct-info-val">Pon–Pet 08–17h · Sub 09–13h</div></div>
+          </div>
+        </div>
+      </div>
+      <div class="rv-r">
+        <div id="form-wrap">
+          <div class="ff"><label>IME I PREZIME *</label><input id="f-ime" type="text" placeholder="Marko Marković"></div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px">
+            <div class="ff"><label>E-MAIL *</label><input id="f-email" type="email" placeholder="marko@email.com"></div>
+            <div class="ff"><label>TELEFON</label><input id="f-tel" type="tel" placeholder="+381 …"></div>
+          </div>
+          <div class="ff">
+            <label>INTERESUJE ME</label>
+            <div class="ff-chips">
+              <button class="chip on" data-chip>Automobilski</button>
+              <button class="chip" data-chip>Moto / Trkaći</button>
+              <button class="chip" data-chip>Dečija sedišta</button>
+              <button class="chip" data-chip>Popravak</button>
+              <button class="chip" data-chip>Po meri</button>
+            </div>
+          </div>
+          <div class="ff"><label>PORUKA *</label><textarea id="f-msg" rows="4" placeholder="Opišite šta vas zanima — vrstu vozila, model pojasa, uslugu ugradnje…"></textarea></div>
+          <button class="f-submit" id="f-btn">POŠALJI PORUKU →</button>
+        </div>
+        <div id="form-sent" class="f-sent" style="display:none">
+          <div class="check">✓</div>
+          <h3>Poruka primljena.</h3>
+          <p>Javimo se u roku od 24 sata.</p>
+          <button onclick="resetForm()">← Nova poruka</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="ft-top">
+    <div class="ft-col">
+      <div style="display:flex;align-items:center;gap:11px;margin-bottom:18px">
+        <div class="n-mark">KG</div>
+        <div class="n-txt"><strong>KG Pojasevi</strong><small>EST. 1995 · KRAGUJEVAC</small></div>
+      </div>
+      <p style="font-size:13px;color:var(--dim);line-height:1.7;max-width:260px;margin-bottom:20px">Srpska proizvodnja sigurnosnih pojaseva — za svako vozilo, za svaku situaciju.</p>
+      <div class="ft-soc">
+        <button class="soc-btn" title="Facebook"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></button>
+        <button class="soc-btn" title="Instagram"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></button>
+        <button class="soc-btn" title="YouTube"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 00-1.95-1.97C18.88 4 12 4 12 4s-6.88 0-8.59.45A2.78 2.78 0 001.46 6.42 29 29 0 001 12a29 29 0 00.46 5.58A2.78 2.78 0 003.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.4a2.78 2.78 0 001.95-1.97A29 29 0 0023 12a29 29 0 00-.46-5.58z"/><polygon fill="#07090b" points="9.75,15.02 15.5,12 9.75,8.98"/></svg></button>
+      </div>
+    </div>
+    <div class="ft-col">
+      <h4>PROIZVODI</h4>
+      <button data-to="products">Automobilski Standard</button>
+      <button data-to="products">Moto i Trkaći</button>
+      <button data-to="products">Dečija Sedišta</button>
+      <button data-to="products">Pribor i Delovi</button>
+    </div>
+    <div class="ft-col">
+      <h4>USLUGE</h4>
+      <button data-to="services">Profesionalna Ugradnja</button>
+      <button data-to="services">Popravak i Obnova</button>
+      <button data-to="services">Prilagođeni Dizajn</button>
+      <button data-to="contact">Konzultacije</button>
+    </div>
+    <div class="ft-col">
+      <h4>FIRMA</h4>
+      <button data-to="timeline">O Nama</button>
+      <button data-to="contact">Kontakt</button>
+      <a href="#">Certifikati</a>
+      <a href="#">Karijere</a>
+    </div>
+  </div>
+  <div class="ft-bot">
+    <span>© 2025 KG POJASEVI — SVA PRAVA ZADRŽANA</span>
+    <span>KRAGUJEVAC, SRBIJA · EST. 1995</span>
+  </div>
+</footer>
+
+<!-- TWEAKS PANEL -->
+<div id="tw">
+  <h5>Tweaks</h5>
+  <div class="tw-row">
+    <span class="tw-lbl">BOJA AKCENTA</span>
+    <div class="tw-sw" id="sw-colors">
+      <div class="swatch on" data-color="#B9FF3A" style="background:#B9FF3A"></div>
+      <div class="swatch" data-color="#3AFFB9" style="background:#3AFFB9"></div>
+      <div class="swatch" data-color="#FFD23F" style="background:#FFD23F"></div>
+      <div class="swatch" data-color="#FF5FF5" style="background:#FF5FF5"></div>
+      <div class="swatch" data-color="#5FF5FF" style="background:#5FF5FF"></div>
+    </div>
+  </div>
+  <div class="tw-row">
+    <span class="tw-lbl">POZADINA</span>
+    <div class="tw-sw" id="sw-bgs">
+      <div class="swatch on" data-bg="#07090b" style="background:#07090b;border:1px solid #333"></div>
+      <div class="swatch" data-bg="#0d0a18" style="background:#0d0a18;border:1px solid #333"></div>
+      <div class="swatch" data-bg="#0a0d07" style="background:#0a0d07;border:1px solid #333"></div>
+      <div class="swatch" data-bg="#0d0707" style="background:#0d0707;border:1px solid #333"></div>
+    </div>
+  </div>
+</div>
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
